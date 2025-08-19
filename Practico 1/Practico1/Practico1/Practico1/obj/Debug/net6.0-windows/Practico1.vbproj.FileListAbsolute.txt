@@ -1,0 +1,16 @@
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\bin\Debug\net6.0-windows\Practico1.exe
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\bin\Debug\net6.0-windows\Practico1.deps.json
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\bin\Debug\net6.0-windows\Practico1.runtimeconfig.json
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\bin\Debug\net6.0-windows\Practico1.dll
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\bin\Debug\net6.0-windows\Practico1.pdb
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.Form1.resources
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.vbproj.GenerateResource.cache
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.AssemblyInfoInputs.cache
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.AssemblyInfo.vb
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.vbproj.CoreCompileInputs.cache
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.dll
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\refint\Practico1.dll
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.pdb
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\Practico1.genruntimeconfig.cache
+C:\Taller 2\Prácticos\Practico1\Practico1\Practico1\obj\Debug\net6.0-windows\ref\Practico1.dll

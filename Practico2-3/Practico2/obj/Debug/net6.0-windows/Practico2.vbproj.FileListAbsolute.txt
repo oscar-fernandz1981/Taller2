@@ -1,0 +1,32 @@
+C:\Users\Jere\source\repos\Practico2\Practico2\bin\Debug\net6.0-windows\Practico2.exe
+C:\Users\Jere\source\repos\Practico2\Practico2\bin\Debug\net6.0-windows\Practico2.deps.json
+C:\Users\Jere\source\repos\Practico2\Practico2\bin\Debug\net6.0-windows\Practico2.runtimeconfig.json
+C:\Users\Jere\source\repos\Practico2\Practico2\bin\Debug\net6.0-windows\Practico2.dll
+C:\Users\Jere\source\repos\Practico2\Practico2\bin\Debug\net6.0-windows\Practico2.pdb
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.Form1.resources
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.vbproj.GenerateResource.cache
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.AssemblyInfoInputs.cache
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.AssemblyInfo.vb
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.vbproj.CoreCompileInputs.cache
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.dll
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\refint\Practico2.dll
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.pdb
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\Practico2.genruntimeconfig.cache
+C:\Users\Jere\source\repos\Practico2\Practico2\obj\Debug\net6.0-windows\ref\Practico2.dll
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\bin\Debug\net6.0-windows\Practico2.exe
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\bin\Debug\net6.0-windows\Practico2.deps.json
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\bin\Debug\net6.0-windows\Practico2.runtimeconfig.json
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\bin\Debug\net6.0-windows\Practico2.dll
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\bin\Debug\net6.0-windows\Practico2.pdb
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.Form1.resources
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.vbproj.GenerateResource.cache
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.AssemblyInfoInputs.cache
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.AssemblyInfo.vb
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.vbproj.CoreCompileInputs.cache
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.dll
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\refint\Practico2.dll
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.pdb
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\Practico2.genruntimeconfig.cache
+C:\Users\Jere\source\repos\Pequeño formulario\Practico2\obj\Debug\net6.0-windows\ref\Practico2.dll
